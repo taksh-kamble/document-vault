@@ -24,7 +24,8 @@
   "dev": "bun run src/server.ts",
   "test": "bun test",
   "typecheck": "bunx tsc --noEmit",
-  "gendb": "bunx prisma generate"
+  "gendb": "bunx prisma generate",
+   "check": "bun run typecheck && bun run test"
 }
 }
 
